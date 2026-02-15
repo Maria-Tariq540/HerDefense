@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Emergency Guide - Immediate actions for dangerous situations including harassment, domestic violence, stalking, and more.">
+    <title>Emergency Guide - HerDefense</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+    <div class="scroll-progress"></div>
+
+    <!-- Navigation (Same as homepage) -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <svg class="navbar-logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 10 L80 30 L80 70 L50 90 L20 70 L20 30 Z" stroke="url(#logo-gradient)" stroke-width="4"
+                        fill="rgba(178, 75, 243, 0.1)" />
+                    <circle cx="50" cy="50" r="15" fill="url(#logo-gradient)" />
+                    <defs>
+                        <linearGradient id="logo-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#b24bf3;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#ff6b9d;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>HerDefense</span>
+            </a>
+
+            <button class="navbar-toggle" aria-label="Toggle navigation menu">
+                <span class="navbar-toggle-line"></span>
+                <span class="navbar-toggle-line"></span>
+                <span class="navbar-toggle-line"></span>
+            </button>
+
+            <ul class="navbar-menu">
+                <li><a href="index.html" class="navbar-link">Home</a></li>
+                <li><a href="emergency-guide.html" class="navbar-link active">Emergency Guide</a></li>
+                <li><a href="self-defense.html" class="navbar-link">Self-Defense</a></li>
+                <li><a href="legal-rights.html" class="navbar-link">Legal Rights</a></li>
+                <li><a href="safety-tech.html" class="navbar-link">Safety Tech</a></li>
+                <li><a href="blog.html" class="navbar-link">Blog</a></li>
+                <li><a href="community.html" class="navbar-link">Community</a></li>
+                <li><a href="contact.html" class="navbar-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="section"
+            style="background: var(--gradient-hero); padding-top: calc(80px + var(--space-3xl)); text-align: center;">
+            <div class="container">
+                <span class="badge badge-emergency animate-fade-in">🚨 Critical Information</span>
+                <h1 class="animate-fade-in-up delay-100" style="margin-top: var(--space-md);">Emergency Guide</h1>
+                <p class="animate-fade-in-up delay-200"
+                    style="font-size: var(--text-lg); color: var(--color-text-secondary); max-width: 700px; margin: 0 auto;">
+                    Quick access to life-saving information for dangerous situations. Know what to do, who to contact,
+                    and how to stay safe.
+                </p>
+            </div>
+        </section>
+
+        <!-- Emergency Helpline Section -->
+        <section class="section-sm"
+            style="background: rgba(255, 51, 102, 0.1); border-top: 2px solid var(--color-emergency-red); border-bottom: 2px solid var(--color-emergency-red);">
+            <div class="container">
+                <div class="text-center">
+                    <h2 style="color: var(--color-emergency-red); margin-bottom: var(--space-md);">🚨 Emergency
+                        Helplines - Available 24/7</h2>
+                    <div class="grid grid-4" style="gap: var(--space-md);">
+                        <a href="tel:911" class="btn btn-emergency" style="text-decoration: none;">
+                            📞 Emergency: 911
+                        </a>
+                        <a href="tel:1800" class="btn btn-emergency" style="text-decoration: none;">
+                            📞 Women's Helpline
+                        </a>
+                        <a href="tel:100" class="btn btn-emergency" style="text-decoration: none;">
+                            📞 Police: 100
+                        </a>
+                        <a href="tel:181" class="btn btn-emergency" style="text-decoration: none;">
+                            📞 Women in Distress: 181
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Emergency Situations Accordion -->
+        <section class="section">
+            <div class="container container-narrow">
+                <div class="text-center" style="margin-bottom: var(--space-2xl);">
+                    <h2>Emergency Situations</h2>
+                    <p style="color: var(--color-text-secondary);">Click on each situation to view detailed guidance</p>
+                </div>
+
+                <!-- Harassment in Public -->
+                <div class="accordion-item scroll-reveal" id="harassment">
+                    <button class="accordion-header">
+                        <span>🚨 Harassment in Public</span>
+                        <span class="accordion-icon">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            <h3 style="color: var(--color-neon-purple); margin-bottom: var(--space-md);">Immediate
+                                Actions:</h3>
+                            <ul style="margin-bottom: var(--space-lg); line-height: 1.8;">
+                                <li><strong>Stay Calm:</strong> Take deep breaths and assess the situation</li>
+                                <li><strong>Create Distance:</strong> Move away from the harasser immediately</li>
+                                <li><strong>Be Loud:</strong> Shout "Leave me alone!" or "Back off!" to attract
+                                    attention</li>
+                                <li><strong>Seek Help:</strong> Move towards crowded areas, shops, or security</li>
+                                <li><strong>Call for Help:</strong> Dial emergency services or women's helpline</li>
+                                <li><strong>Document:</strong> Take photos/videos if safe to do so</li>
+                                <li><strong>Report:</strong> File a complaint with police immediately</li>
+                            </ul>
+
+                            <h3 style="color: var(--color-emergency-red); margin-bottom: var(--space-md);">⚠️ What NOT
+                                to Do:</h3>
+                            <ul style="margin-bottom: var(--space-lg); line-height: 1.8;">
+                                <li>Don't ignore or minimize the harassment</li>
+                                <li>Don't engage in arguments with the harasser</li>
+                                <li>Don't go to isolated areas</li>
+                                <li>Don't delete evidence (messages, photos, videos)</li>
+                                <li>Don't blame yourself - it's never your fault</li>
+                            </ul>
+
+                            <h3 style="color: var(--color-electric-blue); margin-bottom: var(--space-md);">📞 Who to
+                                Contact:</h3>
+                            <div class="grid grid-2" style="gap: var(--space-md);">
+                                <div
+                                    style="background: rgba(0, 212, 255, 0.1); padding: var(--space-md); border-radius: var(--radius-md);">
+                                    <strong>Police:</strong> 100<br>
+                                    <strong>Women's Helpline:</strong> 181<br>
+                                    <strong>Emergency:</strong> 911
+                                </div>
+                                <div
+                                    style="background: rgba(0, 212, 255, 0.1); padding: var(--space-md); border-radius: var(--radius-md);">
+                                    <strong>Women's Commission</strong><br>
+                                    <strong>Local NGOs</strong><br>
+                                    <strong>Trusted Family/Friends</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Domestic Violence -->
+                <div class="accordion-item scroll-reveal" id="domestic-violence">
+                    <button class="accordion-header">
+                        <span>🏠 Domestic Violence</span>
+                        <span class="accordion-icon">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            <h3 style="color: var(--color-neon-purple); margin-bottom: var(--space-md);">Immediate
+                                Actions:</h3>
+                            <ul style="margin-bottom: var(--space-lg); line-height: 1.8;">
+                                <li><strong>Ensure Safety:</strong> Leave the premises if possible and go to a safe
+                                    location</li>
+                                <li><strong>Call for Help:</strong> Contact police (100) or domestic violence helpline
+                                    (181)</li>
+                                <li><strong>Seek Medical Attention:</strong> Get injuries documented at a hospital</li>
+                                <li><strong>Preserve Evidence:</strong> Take photos of injuries, save threatening
+                                    messages</li>
+                                <li><strong>Reach Out:</strong> Contact trusted family, friends, or shelter services
+                                </li>
+                                <li><strong>Legal Protection:</strong> File for protection order/restraining order</li>
+                                <li><strong>Document Everything:</strong> Keep a journal of incidents with dates and
+                                    details</li>
+                            </ul>
+
+                            <h3 style="color: var(--color-emergency-red); margin-bottom: var(--space-md);">⚠️ What NOT
+                                to Do:</h3>
+                            <ul style="margin-bottom: var(--space-lg); line-height: 1.8;">
+                                <li>Don't wait for the violence to escalate</li>
+                                <li>Don't believe promises that "it won't happen again"</li>
+                                <li>Don't isolate yourself from support systems</li>
+                                <li>Don't feel ashamed - abuse is never your fault</li>
+                                <li>Don't return without proper safety measures in place</li>
+                            </ul>
+
+                            <h3 style="color: var(--color-electric-blue); margin-bottom: var(--space-md);">📞 Who to
+                                Contact:</h3>
+                            <div class="grid grid-2" style="gap: var(--space-md);">
+                                <div
+                                    style="background: rgba(0, 212, 255, 0.1); padding: var(--space-md); border-radius: var(--radius-md);">
+                                    <strong>National Domestic Violence Hotline</strong><br>
+                                    <strong>Police:</strong> 100<br>
+                                    <strong>Women's Helpline:</strong> 181
+                                </div>
+                                <div
+                                    style="background: rgba(0, 212, 255, 0.1); padding: var(--space-md); border-radius: var(--radius-md);">
+                                    <strong>Women's Shelter Services</strong><br>
+                                    <strong>Legal Aid Centers</strong><br>
+                                    <strong>Counseling Services</strong>
+                                </div>
+                            </div>
+
+                            <div
+                                style="background: rgba(178, 75, 243, 0.1); padding: var(--space-md); border-radius: var(--radius-md); margin-top: var(--space-md);">
+                                <strong>Safety Plan Essentials:</strong>
+                                <ul style="margin-top: var(--space-sm);">
+                                    <li>Keep emergency bag ready (documents, money, clothes)</li>
+                                    <li>Memorize important phone numbers</li>
+                                    <li>Identify safe places to go</li>
+                                    <li>Have a code word with trusted contacts</li>
+                                    <li>Keep copies of important documents elsewhere</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stalking -->
+                <div class="accordion-item scroll-reveal" id="stalking">
+                    <button class="accordion-header">
+                        <span>👁️ Stalking</span>
+                        <span class="accordion-icon">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            <h3 style="color: var(--color-neon-purple); margin-bottom: var(--space-md);">Immediate
+                                Actions:</h3>
+                            <ul style="margin-bottom: var(--space-lg); line-height: 1.8;">
+                                <li><strong>Document Everything:</strong> Keep detailed records of all stalking
+                                    incidents</li>
+                                <li><strong>Save Evidence:</strong> Screenshots, messages, emails, photos, videos</li>
+                                <li><strong>Report to Police:</strong> File a formal complaint with evidence</li>
+                                <li><strong>Inform Others:</strong> Tell family, friends, employer, and neighbors</li>
+                                <li><strong>Vary Your Routine:</strong> Change routes, timings, and patterns</li>
+                                <li><strong>Enhance Security:</strong> Install locks, cameras, alarm systems</li>
+                                <li><strong>Legal Protection:</strong> Apply for restraining order</li>
+                            </ul>
+
+                            <h3 style="color: var(--color-emergency-red); margin-bottom: var(--space-md);">⚠️ What NOT
+                                to Do:</h3>
+                            <ul style="margin-bottom: var(--space-lg); line-height: 1.8;">
+                                <li>Don't confront the stalker alone</li>
+                                <li>Don't respond to messages or calls</li>
+                                <li>Don't share your location on social media</li>
+                                <li>Don't dismiss it as "not serious enough"</li>
+                                <li>Don't try to handle it alone</li>
+                            </ul>
+
+                            <h3 style="color: var(--color-electric-blue); margin-bottom: var(--space-md);">📞 Who to
+                                Contact:</h3>
+                            <div
+                                style="background: rgba(0, 212, 255, 0.1); padding: var(--space-md); border-radius: var(--radius-md);">
+                                <strong>Police:</strong> 100 | <strong>Cyber Crime Cell</strong> (for online
+                                stalking)<br>
+                                <strong>Women's Commission</strong> | <strong>Legal Aid Services</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kidnapping Attempt -->
+                <div class="accordion-item scroll-reveal" id="kidnapping">
+                    <button class="accordion-header">
+                        <span>⚠️ Kidnapping Attempt</span>
+                        <span class="accordion-icon">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            <h3 style="color: var(--color-neon-purple); margin-bottom: var(--space-md);">Immediate
+                                Actions:</h3>
+                            <ul style="margin-bottom: var(--space-lg); line-height: 1.8;">
+                                <li><strong>Make Noise:</strong> Scream, yell, blow a whistle - attract maximum
+                                    attention</li>
+                                <li><strong>Resist:</strong> Fight back immediately - bite, scratch, kick, use
+                                    self-defense</li>
+                                <li><strong>Drop Items:</strong> Leave a trail (phone, jewelry, ID) for tracking</li>
+                                <li><strong>Memorize Details:</strong> Vehicle type, color, license plate, attacker's
+                                    features</li>
+                                <li><strong>Try to Escape:</strong> Look for opportunities to run to crowded areas</li>
+                                <li><strong>If Grabbed:</strong> Go limp or fight violently - make it difficult to move
+                                    you</li>
+                                <li><strong>Call for Help:</strong> If you have phone access, call 911 immediately</li>
+                            </ul>
+
+                            <h3 style="color: var(--color-emergency-red); margin-bottom: var(--space-md);">⚠️ Prevention
+                                Tips:</h3>
+                            <ul style="margin-bottom: var(--space-lg); line-height: 1.8;">
+                                <li>Stay aware of your surroundings at all times</li>
+                                <li>Avoid isolated areas, especially at night</li>
+                                <li>Share your location with trusted contacts</li>
+                                <li>Trust your instincts - if something feels wrong, it probably is</li>
+                                <li>Keep phone charged and accessible</li>
+                                <li>Walk confidently and purposefully</li>
+                            </ul>
+
+                            <h3 style="color: var(--color-electric-blue); margin-bottom: var(--space-md);">📞 Emergency
+                                Contacts:</h3>
+                            <div
+                                style="background: rgba(255, 51, 102, 0.2); padding: var(--space-md); border-radius: var(--radius-md); border: 2px solid var(--color-emergency-red);">
+                                <strong style="color: var(--color-emergency-red);">CALL IMMEDIATELY:</strong><br>
+                                <strong>Emergency:</strong> 911 | <strong>Police:</strong> 100
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Online Blackmail -->
+                <div class="accordion-item scroll-reveal" id="online-blackmail">
+                    <button class="accordion-header">
+                        <span>💻 Online Blackmail & Cyber Harassment</span>
+                        <span class="accordion-icon">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            <h3 style="color: var(--color-neon-purple); margin-bottom: var(--space-md);">Immediate
+                                Actions:</h3>
+                            <ul style="margin-bottom: var(--space-lg); line-height: 1.8;">
+                                <li><strong>Don't Comply:</strong> Never give in to blackmail demands</li>
+                                <li><strong>Preserve Evidence:</strong> Screenshot everything - messages, profiles,
+                                    threats</li>
+                                <li><strong>Report to Cyber Crime:</strong> File complaint with cyber crime cell
+                                    immediately</li>
+                                <li><strong>Block & Report:</strong> Block the person on all platforms and report to
+                                    platform</li>
+                                <li><strong>Secure Accounts:</strong> Change passwords, enable 2FA, review privacy
+                                    settings</li>
+                                <li><strong>Don't Delete:</strong> Keep all evidence for investigation</li>
+                                <li><strong>Seek Support:</strong> Talk to trusted friends, family, or counselor</li>
+                            </ul>
+
+                            <h3 style="color: var(--color-emergency-red); margin-bottom: var(--space-md);">⚠️ What NOT
+                                to Do:</h3>
+                            <ul style="margin-bottom: var(--space-lg); line-height: 1.8;">
+                                <li>Don't pay money or comply with demands</li>
+                                <li>Don't engage in conversation with blackmailer</li>
+                                <li>Don't delete evidence</li>
+                                <li>Don't suffer in silence - seek help immediately</li>
+                                <li>Don't share intimate content online</li>
+                            </ul>
+
+                            <h3 style="color: var(--color-electric-blue); margin-bottom: var(--space-md);">📞 Who to
+                                Contact:</h3>
+                            <div class="grid grid-2" style="gap: var(--space-md);">
+                                <div
+                                    style="background: rgba(0, 212, 255, 0.1); padding: var(--space-md); border-radius: var(--radius-md);">
+                                    <strong>Cyber Crime Cell</strong><br>
+                                    <strong>National Cyber Crime Portal</strong><br>
+                                    <strong>Women's Helpline:</strong> 181
+                                </div>
+                                <div
+                                    style="background: rgba(0, 212, 255, 0.1); padding: var(--space-md); border-radius: var(--radius-md);">
+                                    <strong>Legal Aid Services</strong><br>
+                                    <strong>Mental Health Support</strong><br>
+                                    <strong>Platform Support Teams</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Travel Safety -->
+                <div class="accordion-item scroll-reveal" id="travel-safety">
+                    <button class="accordion-header">
+                        <span>✈️ Traveling Alone Safety</span>
+                        <span class="accordion-icon">▼</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-body">
+                            <h3 style="color: var(--color-neon-purple); margin-bottom: var(--space-md);">Before You
+                                Travel:</h3>
+                            <ul style="margin-bottom: var(--space-lg); line-height: 1.8;">
+                                <li><strong>Research:</strong> Learn about destination safety, local customs, emergency
+                                    numbers</li>
+                                <li><strong>Share Itinerary:</strong> Give detailed travel plans to trusted contacts
+                                </li>
+                                <li><strong>Book Wisely:</strong> Choose well-reviewed, safe accommodations</li>
+                                <li><strong>Pack Smart:</strong> Carry personal alarm, door lock, first aid kit</li>
+                                <li><strong>Register:</strong> Register with embassy if traveling internationally</li>
+                                <li><strong>Insurance:</strong> Get comprehensive travel insurance</li>
+                            </ul>
+
+                            <h3 style="color: var(--color-neon-purple); margin-bottom: var(--space-md);">During Travel:
+                            </h3>
+                            <ul style="margin-bottom: var(--space-lg); line-height: 1.8;">
+                                <li><strong>Stay Connected:</strong> Keep phone charged, have local SIM/data</li>
+                                <li><strong>Share Location:</strong> Use location sharing with trusted contacts</li>
+                                <li><strong>Trust Instincts:</strong> If situation feels unsafe, leave immediately</li>
+                                <li><strong>Avoid Isolation:</strong> Stay in well-lit, populated areas</li>
+                                <li><strong>Secure Valuables:</strong> Use hotel safe, don't flash expensive items</li>
+                                <li><strong>Transportation:</strong> Use licensed taxis/rideshares, avoid unmarked
+                                    vehicles</li>
+                                <li><strong>Accommodation:</strong> Check locks, use door wedge, know emergency exits
+                                </li>
+                            </ul>
+
+                            <h3 style="color: var(--color-emergency-red); margin-bottom: var(--space-md);">⚠️ Red Flags:
+                            </h3>
+                            <ul style="margin-bottom: var(--space-lg); line-height: 1.8;">
+                                <li>Someone following you or watching you</li>
+                                <li>Drinks left unattended or tasting unusual</li>
+                                <li>Overly friendly strangers asking personal questions</li>
+                                <li>Pressure to go somewhere isolated</li>
+                                <li>Accommodation that doesn't match booking</li>
+                            </ul>
+
+                            <h3 style="color: var(--color-electric-blue); margin-bottom: var(--space-md);">📞 Emergency
+                                Contacts:</h3>
+                            <div
+                                style="background: rgba(0, 212, 255, 0.1); padding: var(--space-md); border-radius: var(--radius-md);">
+                                <strong>Local Emergency Number</strong> | <strong>Embassy/Consulate</strong><br>
+                                <strong>Hotel Security</strong> | <strong>Tourist Police</strong><br>
+                                <strong>Trusted Contacts Back Home</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Additional Resources -->
+        <section class="section" style="background: rgba(26, 26, 46, 0.3);">
+            <div class="container">
+                <div class="text-center" style="margin-bottom: var(--space-xl);">
+                    <h2>Additional Resources</h2>
+                </div>
+
+                <div class="grid grid-3">
+                    <a href="self-defense.html" class="card hover-lift" style="text-decoration: none;">
+                        <h3 class="card-title">🥋 Self-Defense Training</h3>
+                        <p class="card-text">Learn practical techniques to protect yourself in dangerous situations.</p>
+                    </a>
+
+                    <a href="legal-rights.html" class="card hover-lift" style="text-decoration: none;">
+                        <h3 class="card-title">⚖️ Legal Rights</h3>
+                        <p class="card-text">Understand your legal rights and how to file complaints.</p>
+                    </a>
+
+                    <a href="safety-tech.html" class="card hover-lift" style="text-decoration: none;">
+                        <h3 class="card-title">📱 Safety Technology</h3>
+                        <p class="card-text">Explore apps and devices that enhance your safety.</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (Same as homepage) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="footer-emergency">
+                        <div class="footer-emergency-title">🚨 Emergency Helpline</div>
+                        <a href="tel:911" class="footer-emergency-number"
+                            style="text-decoration: none; color: var(--color-text-primary);">911</a>
+                        <p
+                            style="color: var(--color-text-secondary); font-size: var(--text-sm); margin-top: var(--space-xs);">
+                            Available 24/7</p>
+                    </div>
+                    <h3>HerDefense</h3>
+                    <p style="color: var(--color-text-secondary);">Empowering women through knowledge, awareness, and
+                        practical skills for safety and self-defense.</p>
+                    <p class="footer-tagline">"Knowledge is Power. Protection is Strength."</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="emergency-guide.html" class="footer-link">Emergency Guide</a></li>
+                        <li><a href="self-defense.html" class="footer-link">Self-Defense Training</a></li>
+                        <li><a href="legal-rights.html" class="footer-link">Legal Rights</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="safety-tech.html" class="footer-link">Safety Technology</a></li>
+                        <li><a href="blog.html" class="footer-link">Awareness Blog</a></li>
+                        <li><a href="community.html" class="footer-link">Community Support</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact & Help</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link">Terms of Service</a></li>
+                        <li><a href="#" class="footer-link">Disclaimer</a></li>
+                        <li><a href="#" class="footer-link">Accessibility</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 HerDefense. All rights reserved. Made with 💜 for women's safety and empowerment.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="emergency-button no-print" aria-label="Emergency help">SOS</button>
+
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/emergency.js"></script>
+    <script>
+        // Initialize accordion
+        document.addEventListener('DOMContentLoaded', () => {
+            window.HerDefense.initAccordion();
+        });
+    </script>
+</body>
+
+</html>

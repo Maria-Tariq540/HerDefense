@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Awareness Blog - Latest articles on women's safety, self-defense tips, legal updates, and empowerment stories.">
+    <title>Awareness Blog - HerDefense</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+    <div class="scroll-progress"></div>
+
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <svg class="navbar-logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 10 L80 30 L80 70 L50 90 L20 70 L20 30 Z" stroke="url(#logo-gradient)" stroke-width="4"
+                        fill="rgba(178, 75, 243, 0.1)" />
+                    <circle cx="50" cy="50" r="15" fill="url(#logo-gradient)" />
+                    <defs>
+                        <linearGradient id="logo-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#b24bf3;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#ff6b9d;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>HerDefense</span>
+            </a>
+
+            <button class="navbar-toggle" aria-label="Toggle navigation menu">
+                <span class="navbar-toggle-line"></span>
+                <span class="navbar-toggle-line"></span>
+                <span class="navbar-toggle-line"></span>
+            </button>
+
+            <ul class="navbar-menu">
+                <li><a href="index.html" class="navbar-link">Home</a></li>
+                <li><a href="emergency-guide.html" class="navbar-link">Emergency Guide</a></li>
+                <li><a href="self-defense.html" class="navbar-link">Self-Defense</a></li>
+                <li><a href="legal-rights.html" class="navbar-link">Legal Rights</a></li>
+                <li><a href="safety-tech.html" class="navbar-link">Safety Tech</a></li>
+                <li><a href="blog.html" class="navbar-link active">Blog</a></li>
+                <li><a href="community.html" class="navbar-link">Community</a></li>
+                <li><a href="contact.html" class="navbar-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <section class="section"
+            style="background: var(--gradient-hero); padding-top: calc(80px + var(--space-3xl)); text-align: center;">
+            <div class="container">
+                <span class="badge badge-primary animate-fade-in">📰 Stay Informed</span>
+                <h1 class="animate-fade-in-up delay-100" style="margin-top: var(--space-md);">Awareness Blog</h1>
+                <p class="animate-fade-in-up delay-200"
+                    style="font-size: var(--text-lg); color: var(--color-text-secondary); max-width: 700px; margin: 0 auto;">
+                    Latest insights, tips, and stories to keep you informed and empowered.
+                </p>
+            </div>
+        </section>
+
+        <!-- Search and Filter -->
+        <section class="section-sm" style="background: rgba(26, 26, 46, 0.3);">
+            <div class="container">
+                <div
+                    style="display: flex; gap: var(--space-md); flex-wrap: wrap; align-items: center; justify-content: center;">
+                    <input type="search" class="search-input" placeholder="Search articles..."
+                        style="max-width: 400px; flex: 1; min-width: 250px;">
+                    <div style="display: flex; gap: var(--space-sm); flex-wrap: wrap;">
+                        <button class="btn btn-sm btn-outline active" data-filter="all">All</button>
+                        <button class="btn btn-sm btn-outline" data-filter="safety-tips">Safety Tips</button>
+                        <button class="btn btn-sm btn-outline" data-filter="self-defense">Self-Defense</button>
+                        <button class="btn btn-sm btn-outline" data-filter="legal">Legal</button>
+                        <button class="btn btn-sm btn-outline" data-filter="stories">Stories</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Article -->
+        <section class="section">
+            <div class="container">
+                <div class="card scroll-reveal" style="background: var(--gradient-hero); padding: 0; overflow: hidden;">
+                    <div class="grid grid-2" style="gap: 0;">
+                        <div
+                            style="background: rgba(178, 75, 243, 0.2); aspect-ratio: 16/10; display: flex; align-items: center; justify-content: center; font-size: var(--text-6xl);">
+                            ✨
+                        </div>
+                        <div style="padding: var(--space-2xl);">
+                            <span class="badge badge-primary" style="margin-bottom: var(--space-md);">Featured
+                                Article</span>
+                            <h2 style="margin-bottom: var(--space-md);">10 Essential Safety Habits Every Woman Should
+                                Practice Daily</h2>
+                            <p
+                                style="color: var(--color-text-secondary); margin-bottom: var(--space-lg); line-height: 1.8;">
+                                Discover simple yet powerful daily habits that can significantly enhance your personal
+                                safety. From situational awareness to digital security, these practices will help you
+                                stay protected in various environments.
+                            </p>
+                            <div
+                                style="display: flex; gap: var(--space-md); align-items: center; margin-bottom: var(--space-lg); color: var(--color-text-secondary); font-size: var(--text-sm);">
+                                <span>📅 Feb 15, 2026</span>
+                                <span>⏱️ 8 min read</span>
+                                <span>👤 Safety Expert</span>
+                            </div>
+                            <button class="btn btn-primary">Read Article</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recent Articles -->
+        <section class="section" style="background: rgba(26, 26, 46, 0.3);">
+            <div class="container">
+                <h2 class="text-center scroll-reveal" style="margin-bottom: var(--space-2xl);">Recent Articles</h2>
+
+                <div class="grid grid-3">
+                    <!-- Article 1 -->
+                    <article class="card scroll-reveal hover-lift" data-category="safety-tips">
+                        <div
+                            style="background: rgba(178, 75, 243, 0.2); aspect-ratio: 16/9; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; margin-bottom: var(--space-md); font-size: var(--text-4xl);">
+                            🏙️
+                        </div>
+                        <span class="badge badge-info" style="margin-bottom: var(--space-sm);">Safety Tips</span>
+                        <h3 class="card-title">Staying Safe in Urban Areas: A Complete Guide</h3>
+                        <p class="card-text">Navigate city life confidently with these essential urban safety strategies
+                            and awareness techniques.</p>
+                        <div
+                            style="display: flex; gap: var(--space-md); color: var(--color-text-secondary); font-size: var(--text-sm); margin-top: var(--space-md);">
+                            <span>📅 Feb 14, 2026</span>
+                            <span>⏱️ 6 min</span>
+                        </div>
+                    </article>
+
+                    <!-- Article 2 -->
+                    <article class="card scroll-reveal delay-100 hover-lift" data-category="self-defense">
+                        <div
+                            style="background: rgba(178, 75, 243, 0.2); aspect-ratio: 16/9; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; margin-bottom: var(--space-md); font-size: var(--text-4xl);">
+                            🥋
+                        </div>
+                        <span class="badge badge-primary" style="margin-bottom: var(--space-sm);">Self-Defense</span>
+                        <h3 class="card-title">5 Self-Defense Moves You Can Learn in 10 Minutes</h3>
+                        <p class="card-text">Quick and effective techniques that require no prior training or special
+                            equipment to master.</p>
+                        <div
+                            style="display: flex; gap: var(--space-md); color: var(--color-text-secondary); font-size: var(--text-sm); margin-top: var(--space-md);">
+                            <span>📅 Feb 13, 2026</span>
+                            <span>⏱️ 5 min</span>
+                        </div>
+                    </article>
+
+                    <!-- Article 3 -->
+                    <article class="card scroll-reveal delay-200 hover-lift" data-category="legal">
+                        <div
+                            style="background: rgba(178, 75, 243, 0.2); aspect-ratio: 16/9; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; margin-bottom: var(--space-md); font-size: var(--text-4xl);">
+                            ⚖️
+                        </div>
+                        <span class="badge badge-info" style="margin-bottom: var(--space-sm);">Legal</span>
+                        <h3 class="card-title">Understanding Your Legal Rights: A Woman's Guide</h3>
+                        <p class="card-text">Know your rights in various situations and learn how to protect yourself
+                            legally.</p>
+                        <div
+                            style="display: flex; gap: var(--space-md); color: var(--color-text-secondary); font-size: var(--text-sm); margin-top: var(--space-md);">
+                            <span>📅 Feb 12, 2026</span>
+                            <span>⏱️ 10 min</span>
+                        </div>
+                    </article>
+
+                    <!-- Article 4 -->
+                    <article class="card scroll-reveal delay-300 hover-lift" data-category="safety-tips">
+                        <div
+                            style="background: rgba(178, 75, 243, 0.2); aspect-ratio: 16/9; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; margin-bottom: var(--space-md); font-size: var(--text-4xl);">
+                            🌙
+                        </div>
+                        <span class="badge badge-info" style="margin-bottom: var(--space-sm);">Safety Tips</span>
+                        <h3 class="card-title">Night Safety: Essential Tips for Walking Alone After Dark</h3>
+                        <p class="card-text">Practical advice for staying safe during nighttime commutes and evening
+                            activities.</p>
+                        <div
+                            style="display: flex; gap: var(--space-md); color: var(--color-text-secondary); font-size: var(--text-sm); margin-top: var(--space-md);">
+                            <span>📅 Feb 11, 2026</span>
+                            <span>⏱️ 7 min</span>
+                        </div>
+                    </article>
+
+                    <!-- Article 5 -->
+                    <article class="card scroll-reveal delay-400 hover-lift" data-category="stories">
+                        <div
+                            style="background: rgba(178, 75, 243, 0.2); aspect-ratio: 16/9; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; margin-bottom: var(--space-md); font-size: var(--text-4xl);">
+                            💪
+                        </div>
+                        <span class="badge badge-primary" style="margin-bottom: var(--space-sm);">Empowerment
+                            Story</span>
+                        <h3 class="card-title">How Self-Defense Training Changed My Life</h3>
+                        <p class="card-text">A personal journey of transformation, confidence, and empowerment through
+                            martial arts.</p>
+                        <div
+                            style="display: flex; gap: var(--space-md); color: var(--color-text-secondary); font-size: var(--text-sm); margin-top: var(--space-md);">
+                            <span>📅 Feb 10, 2026</span>
+                            <span>⏱️ 8 min</span>
+                        </div>
+                    </article>
+
+                    <!-- Article 6 -->
+                    <article class="card scroll-reveal delay-500 hover-lift" data-category="safety-tips">
+                        <div
+                            style="background: rgba(178, 75, 243, 0.2); aspect-ratio: 16/9; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; margin-bottom: var(--space-md); font-size: var(--text-4xl);">
+                            📱
+                        </div>
+                        <span class="badge badge-info" style="margin-bottom: var(--space-sm);">Digital Safety</span>
+                        <h3 class="card-title">Protecting Your Digital Privacy: Essential Apps and Settings</h3>
+                        <p class="card-text">Safeguard your online presence with these crucial privacy tools and
+                            security measures.</p>
+                        <div
+                            style="display: flex; gap: var(--space-md); color: var(--color-text-secondary); font-size: var(--text-sm); margin-top: var(--space-md);">
+                            <span>📅 Feb 9, 2026</span>
+                            <span>⏱️ 9 min</span>
+                        </div>
+                    </article>
+
+                    <!-- Article 7 -->
+                    <article class="card scroll-reveal hover-lift" data-category="self-defense">
+                        <div
+                            style="background: rgba(178, 75, 243, 0.2); aspect-ratio: 16/9; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; margin-bottom: var(--space-md); font-size: var(--text-4xl);">
+                            🎯
+                        </div>
+                        <span class="badge badge-primary" style="margin-bottom: var(--space-sm);">Self-Defense</span>
+                        <h3 class="card-title">Situational Awareness: Your First Line of Defense</h3>
+                        <p class="card-text">Learn to read your environment and recognize potential threats before they
+                            escalate.</p>
+                        <div
+                            style="display: flex; gap: var(--space-md); color: var(--color-text-secondary); font-size: var(--text-sm); margin-top: var(--space-md);">
+                            <span>📅 Feb 8, 2026</span>
+                            <span>⏱️ 6 min</span>
+                        </div>
+                    </article>
+
+                    <!-- Article 8 -->
+                    <article class="card scroll-reveal delay-100 hover-lift" data-category="legal">
+                        <div
+                            style="background: rgba(178, 75, 243, 0.2); aspect-ratio: 16/9; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; margin-bottom: var(--space-md); font-size: var(--text-4xl);">
+                            📋
+                        </div>
+                        <span class="badge badge-info" style="margin-bottom: var(--space-sm);">Legal</span>
+                        <h3 class="card-title">How to File a Police Complaint: Step-by-Step Guide</h3>
+                        <p class="card-text">Everything you need to know about filing an FIR and navigating the legal
+                            process.</p>
+                        <div
+                            style="display: flex; gap: var(--space-md); color: var(--color-text-secondary); font-size: var(--text-sm); margin-top: var(--space-md);">
+                            <span>📅 Feb 7, 2026</span>
+                            <span>⏱️ 11 min</span>
+                        </div>
+                    </article>
+
+                    <!-- Article 9 -->
+                    <article class="card scroll-reveal delay-200 hover-lift" data-category="stories">
+                        <div
+                            style="background: rgba(178, 75, 243, 0.2); aspect-ratio: 16/9; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; margin-bottom: var(--space-md); font-size: var(--text-4xl);">
+                            🌟
+                        </div>
+                        <span class="badge badge-primary" style="margin-bottom: var(--space-sm);">Success Story</span>
+                        <h3 class="card-title">From Victim to Advocate: One Woman's Journey</h3>
+                        <p class="card-text">An inspiring story of resilience, recovery, and helping others find their
+                            strength.</p>
+                        <div
+                            style="display: flex; gap: var(--space-md); color: var(--color-text-secondary); font-size: var(--text-sm); margin-top: var(--space-md);">
+                            <span>📅 Feb 6, 2026</span>
+                            <span>⏱️ 12 min</span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="text-center" style="margin-top: var(--space-2xl);">
+                    <button class="btn btn-outline btn-lg">Load More Articles</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Signup -->
+        <section class="section">
+            <div class="container container-narrow">
+                <div class="card scroll-reveal"
+                    style="background: var(--gradient-hero); text-align: center; padding: var(--space-2xl);">
+                    <h2 style="margin-bottom: var(--space-md);">📬 Stay Updated</h2>
+                    <p
+                        style="color: var(--color-text-secondary); margin-bottom: var(--space-xl); max-width: 500px; margin-left: auto; margin-right: auto;">
+                        Subscribe to our newsletter for weekly safety tips, legal updates, and empowerment stories
+                        delivered to your inbox.
+                    </p>
+                    <form class="form" style="max-width: 500px; margin: 0 auto;">
+                        <div style="display: flex; gap: var(--space-sm);">
+                            <input type="email" class="form-input" placeholder="Enter your email" required
+                                style="flex: 1;">
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </div>
+                        <p
+                            style="color: var(--color-text-secondary); font-size: var(--text-sm); margin-top: var(--space-sm);">
+                            We respect your privacy. Unsubscribe anytime.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="footer-emergency">
+                        <div class="footer-emergency-title">🚨 Emergency Helpline</div>
+                        <a href="tel:911" class="footer-emergency-number"
+                            style="text-decoration: none; color: var(--color-text-primary);">911</a>
+                        <p
+                            style="color: var(--color-text-secondary); font-size: var(--text-sm); margin-top: var(--space-xs);">
+                            Available 24/7</p>
+                    </div>
+                    <h3>HerDefense</h3>
+                    <p style="color: var(--color-text-secondary);">Empowering women through knowledge, awareness, and
+                        practical skills for safety and self-defense.</p>
+                    <p class="footer-tagline">"Knowledge is Power. Protection is Strength."</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="emergency-guide.html" class="footer-link">Emergency Guide</a></li>
+                        <li><a href="self-defense.html" class="footer-link">Self-Defense Training</a></li>
+                        <li><a href="legal-rights.html" class="footer-link">Legal Rights</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="safety-tech.html" class="footer-link">Safety Technology</a></li>
+                        <li><a href="blog.html" class="footer-link">Awareness Blog</a></li>
+                        <li><a href="community.html" class="footer-link">Community Support</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact & Help</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link">Terms of Service</a></li>
+                        <li><a href="#" class="footer-link">Disclaimer</a></li>
+                        <li><a href="#" class="footer-link">Accessibility</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 HerDefense. All rights reserved. Made with 💜 for women's safety and empowerment.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="emergency-button no-print" aria-label="Emergency help">SOS</button>
+
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/emergency.js"></script>
+</body>
+
+</html>
