@@ -63,6 +63,11 @@ To create a safe, informative, and empowering digital space where women can acce
   - Online Blackmail & Cyber Harassment
   - Travel Safety
 
+### 🛡️ Advanced Safety Tools (New!)
+- **Quick Exit Button** - Instantly leave the site and clear history (Red button top-right or press Esc 3 times)
+- **Personal Siren** - Flashing strobe and alarm sound to deter attackers
+- **Location Share** - One-tap WhatsApp location sharing with GPS accuracy
+
 ### 🥋 Self-Defense Training
 - **Multi-Level Curriculum** - Beginner, Intermediate, and Advanced techniques
 - **20+ Techniques** - Palm strikes, elbow strikes, knee strikes, escape methods
@@ -113,7 +118,7 @@ To create a safe, informative, and empowering digital space where women can acce
 ## 🎬 Demo
 
 ### Live Demo
-🔗 **[View Live Site](#)** *(Add your Vercel URL here after deployment)*
+🔗 **[View Live Site](https://herdefense.vercel.app)**
 
 ### Quick Preview
 - **Homepage**: Modern hero section with comprehensive overview
