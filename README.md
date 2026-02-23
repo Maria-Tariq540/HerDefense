@@ -662,10 +662,10 @@ If you're in immediate danger:
 
 ## 📞 Contact
 
-**Project Maintainer**: Your Name  
-**Email**: your.email@example.com  
+**Project Maintainer**: Maria Tariq  
+**Email**: muhmmadalibintariq@gmail.com 
 **Website**: [herdefense.vercel.app](#)  
-**GitHub**: [@yourusername](https://github.com/yourusername)
+**GitHub**: [@Maria-Tariq540](https://github.com/Maria-Tariq540)
 
 ---
 
